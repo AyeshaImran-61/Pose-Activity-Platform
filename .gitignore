@@ -1,0 +1,13 @@
+.venv/
+venv/
+__pycache__/
+*.pyc
+.env
+.streamlit/secrets.toml
+*.mp4
+*.avi
+*.mov
+*.mkv
+outputs/
+temp/
+.DS_Store
